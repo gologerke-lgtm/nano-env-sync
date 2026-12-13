@@ -1,0 +1,14 @@
+{
+  "name": "nano-env-sync",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js .env Secret Leak Scanner, AES-256-GCM Vault & Diff Dashboard",
+  "main": "src/vault.js",
+  "bin": {
+    "nano-env": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js serve",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

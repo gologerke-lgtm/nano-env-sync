@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.jks
+*.zip
+.DS_Store
